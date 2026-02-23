@@ -1,1 +1,4 @@
 Work on branch B
+Work on branch A
+
+added manually to merge
